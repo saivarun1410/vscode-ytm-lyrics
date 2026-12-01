@@ -101,12 +101,12 @@
     "test": "node test/smoke.mjs"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "@types/vscode": "^1.85.0",
-    "@types/ws": "^8.5.13",
+    "@types/ws": "^8.18.2",
     "esbuild": "^0.24.0",
     "typescript": "^5.7.2"
   }
